@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of 2 备份 of heartbridge for hackathon 0206",
+  "description": "A divine support companion for Sammy, providing behavior analysis, community connection, and expert clinical resources.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
